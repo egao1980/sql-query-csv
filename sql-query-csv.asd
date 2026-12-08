@@ -1,9 +1,9 @@
 (defsystem "sql-query-csv"
-  :version "0.1.0"
+  :version "0.1.1"
   :description "sql-query backend — compile SELECT AST to Lisp over CSV files"
   :author "egao1980"
   :license "MIT"
-  :depends-on ("sql-query" "uiop")
+  :depends-on ("sql-query" "csv-protocol" "uiop")
   :serial t
   :pathname "src"
   :components ((:file "package")

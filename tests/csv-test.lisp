@@ -184,3 +184,18 @@
     (ok (signals (query-csv (select (columns :id) (from :missing))
                             :dialect d)
                  'sql-query-error))))
+
+(deftest csv-quoted-field-spans-lines
+  "#3: RFC 4180 quoted fields keep LF / CRLF, quotes and commas."
+  (uiop:with-temporary-file (:pathname path :type "csv")
+    (with-open-file (out path :direction :output :if-exists :supersede)
+      (format out "id,note~C~C" #\Return #\Linefeed)
+      (format out "1,\"line1~Cline2\"~C~C" #\Linefeed #\Return #\Linefeed)
+      (format out "2,\"a~C~Cb, \"\"c\"\"\"~C~C" #\Return #\Linefeed #\Return #\Linefeed)
+      (format out "~C~C3,plain~C~C" #\Return #\Linefeed #\Return #\Linefeed))
+    (let ((rows (read-csv-file path)))
+      (ok (= 3 (length rows)))
+      (ok (equal (format nil "line1~Cline2" #\Linefeed) (getf (first rows) :note)))
+      (ok (equal (format nil "a~C~Cb, \"c\"" #\Return #\Linefeed)
+                 (getf (second rows) :note)))
+      (ok (equal '(1 2 3) (mapcar (lambda (r) (getf r :id)) rows))))))
