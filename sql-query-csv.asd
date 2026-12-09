@@ -1,7 +1,7 @@
 (defsystem "sql-query-csv"
   :version "0.1.1"
   :description "sql-query backend — compile SELECT AST to Lisp over CSV files"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("sql-query" "csv-protocol" "uiop")
   :serial t
