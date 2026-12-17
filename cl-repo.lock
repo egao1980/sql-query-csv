@@ -1,36 +1,36 @@
 ;;; cl-repo.lock -- auto-generated, do not edit
 ((:system "alexandria" :version "1.0.1" :index-digest
-  "sha256:bf8a088cb72d10749fba2ad60f9896e47b2e7dd93a2bd590ff02bf214d04ed09"
+  "sha256:d494ab8de2265f0ddd53b8a364fdfa9cfabce955e59c050a1f1df87ba907261b"
   :registry "https://ghcr.io")
  (:system "babel" :version "0.5.0" :index-digest
-  "sha256:d983791b1f2b1116fc23e003dede3beb0df1546bdf3872d35153be2d1e47e013"
+  "sha256:e163898ebbfdf2a26b9ce63823e0c4312e122ff4ed6e202150760e0ce9534150"
   :registry "https://ghcr.io")
  (:system "bordeaux-threads" :version "0.9.4" :index-digest
-  "sha256:d8a0e4c91b78100a7b11595c2b954ab34c0ed2650686bedf5ee3b6b6fcb446f3"
+  "sha256:15f113bba08e33a834563003cc0c292b46efdca7d0e8e036a6558258268f4270"
   :registry "https://ghcr.io")
  (:system "cl-ppcre" :version "2.1.2" :index-digest
-  "sha256:87838d0bb421286e3e8797b5068f45750d1ff9c529af2758b5349731ea55ccdb"
+  "sha256:e42e6351e1bae1fd27c83ec90c69d38b89d1b5e8966bbc2926a7930d8ba4d35c"
   :registry "https://ghcr.io")
  (:system "csv-protocol" :version "0.1.0" :index-digest
   "sha256:f495b977f6f5a456ed0a766faaafee5c6d0b7337890e63e6d80ba44c0b1bdae3"
   :registry "https://ghcr.io")
  (:system "dissect" :version "1.0.0" :index-digest
-  "sha256:ad260c48c9d7e7551f83c25d859ac1ad1c708e24c11ef727ddc675658f1b1d2c"
+  "sha256:64c43441ed71b129ec7972e9f62279bfdb0c781a1c95441e781be98732ad9c6b"
   :registry "https://ghcr.io")
  (:system "rove" :version "0.13.3" :index-digest
   "sha256:0091f1a087230a6e0b7f916c4a6305b4d601ed5ac44029f2b92a3eaed7a5b51e"
   :registry "https://ghcr.io")
  (:system "serdes-protocol" :version "0.4.0" :index-digest
-  "sha256:46238158d11fedc13cd6956047eb6fa205ebbba86653d815aaba3ffec493a427"
+  "sha256:f3081a32cb5198f7488e0065d93812d2ff2d0bf501d6088b97dec776d857eb87"
   :registry "https://ghcr.io")
- (:system "sql-protocol" :version "0.3.0" :index-digest
-  "sha256:6ebb6237a0617d4ea673a70b919e9d365ed49939abc95963eaf31c593744e0b1"
+ (:system "sql-protocol" :version "0.5.0" :index-digest
+  "sha256:431e5ebf8107ce680dfa98b246aa28295b952ff635169b2fec81706ac4525cd6"
   :registry "https://ghcr.io")
- (:system "sql-query" :version "0.2.4" :index-digest
-  "sha256:1637e1615757d70fbda2d789060d337f930a562db1c92511bbd2577da47d756c"
+ (:system "sql-query" :version "0.4.0" :index-digest
+  "sha256:60c16162c90146d4ecf1207a96ef546245eb21f12c749caf3d05c4b34a9db514"
   :registry "https://ghcr.io")
- (:system "trivial-features" :version "1.0" :index-digest
-  "sha256:065c5a762d8346b68c55d522577d611f5e084f8d0638e3217be822951a18009b"
+ (:system "trivial-features" :version "1.0.1" :index-digest
+  "sha256:15c8878cf6a4bc3ec0caee8cd71928e27d2142c53850034c8195a0006e08f920"
   :registry "https://ghcr.io")
  (:system "trivial-gray-streams" :version "2.1" :index-digest
   "sha256:3e24b9712a66f2325b95c553d2da0e975a3646751bb061076e1b3248e22a3534"
@@ -38,4 +38,4 @@
 ;;; the project files this lock was resolved from
 (:inputs
  (("sql-query-csv.asd"
-   "sha256:5648c68ae3a8884f0f15e6cefc51b3b11a30b7bbbc274c5e97dccbb393de161d")))
+   "sha256:bac92570f3bf033e209e402399462cd8b4f19e9196d2eeaf4bcb7a256f4ec931")))
