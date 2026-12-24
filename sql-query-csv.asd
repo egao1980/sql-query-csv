@@ -14,7 +14,8 @@
   :in-order-to ((test-op (test-op "sql-query-csv/tests"))))
 
 (defsystem "sql-query-csv/tests"
-  :depends-on ("sql-query-csv" "rove")
+  :depends-on ("sql-query-csv" (:version "rove" "0.15.1")
+               (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :serial t
   :components ((:file "package")
